@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Tribu</title>
+  <rect width="512" height="512" rx="112" fill="#2f6fde"/>
+  <g fill="#ffffff">
+    <circle cx="176" cy="196" r="52"/>
+    <circle cx="336" cy="196" r="52"/>
+    <circle cx="256" cy="282" r="38"/>
+    <path d="M96 400c0-60 36-104 80-104s80 44 80 104z"/>
+    <path d="M256 400c0-60 36-104 80-104s80 44 80 104z"/>
+  </g>
+  <path d="M200 412c0-44 25-76 56-76s56 32 56 76z" fill="#159467"/>
+</svg>
